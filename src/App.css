@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: white;
+}
+
+/* Container */
+
+.app-container {
+  width: 100%;
+  height: 100vh;
+  padding: 30px 60px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+
+.header {
+  flex-shrink: 0;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 42px;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #4caf50, #45a049);
+
+  background-clip: text;
+}
+
+.header p {
+  color: #94a3b8;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Excel Button */
+
+.excel-btn {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  align-self: fit-content;
+}
+
+.excel-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+
+.excel-btn:active {
+  transform: translateY(0);
+}
+
+/* Layout */
+
+.content {
+  display: flex;
+  gap: 30px;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+/* Cards */
+
+.form-section,
+.table-section {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 14px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.form-section {
+  width: 350px;
+  flex-shrink: 0;
+}
+
+.table-section {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Form */
+
+.form-section h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  color: #cbd5f5;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: rgba(2, 6, 23, 0.8);
+  color: white;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4caf50;
+  background: rgba(2, 6, 23, 1);
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.2);
+}
+
+.form-group input::placeholder {
+  color: #64748b;
+}
+
+/* Add Button */
+
+.add-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+thead {
+  background: #020617;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  color: #94a3b8;
+}
+
+td {
+  padding: 14px;
+  border-top: 1px solid #1e293b;
+}
+
+/* Responsive */
+
+.edit-btn {
+  background: #2563eb;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hover */
+
+tr:hover {
+  background: #0f172a;
+}

@@ -1,0 +1,204 @@
+/* StudentTable styling */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.table-header h2 {
+  margin: 0;
+  flex: 1;
+}
+
+.search-box-container {
+  flex: 1;
+  max-width: 300px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid rgba(76, 175, 80, 0.3);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.95);
+  font-size: 14px;
+  color: #333;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.search-box:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.4);
+  background-color: white;
+}
+
+.search-box::placeholder {
+  color: #999;
+}
+
+.no-students {
+  text-align: center;
+  color: #666;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  background: linear-gradient(90deg, #4caf50, #45a049);
+  color: white;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+tr {
+  transition: all 0.3s ease;
+}
+
+tr:hover {
+  background-color: #f0f9f7;
+}
+
+tr.editing {
+  background-color: #e8f5f0;
+  box-shadow: inset 0 0 10px rgba(76, 175, 80, 0.1);
+}
+
+/* Edit inputs in table */
+.edit-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #4caf50;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #333;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.edit-input:focus {
+  outline: none;
+  border-color: #2e7d32;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.5);
+  background-color: #f0fff7;
+}
+
+/* Action buttons container */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.action-buttons-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+/* Action buttons */
+.edit-btn,
+.delete-btn,
+.save-btn,
+.cancel-btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+  flex: 1;
+  min-width: 80px;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(135deg, #45a049, #388e3c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.4);
+}
+
+.edit-btn:active {
+  transform: translateY(0);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #f44336, #da190b);
+  color: white;
+  flex: 1;
+  min-width: 90px;
+}
+
+.delete-btn:hover {
+  background: linear-gradient(135deg, #da190b, #c41c00);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(244, 67, 54, 0.4);
+}
+
+.delete-btn:active {
+  transform: translateY(0);
+}
+
+.save-btn {
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+  color: white;
+  width: 100%;
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #1976d2, #1565c0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(33, 150, 243, 0.4);
+}
+
+.save-btn:active {
+  transform: translateY(0);
+}
+
+.cancel-btn {
+  background: linear-gradient(135deg, #757575, #616161);
+  color: white;
+  width: 100%;
+}
+
+.cancel-btn:hover {
+  background: linear-gradient(135deg, #616161, #424242);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(97, 97, 97, 0.4);
+}
+
+.cancel-btn:active {
+  transform: translateY(0);
+}
